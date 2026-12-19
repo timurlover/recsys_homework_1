@@ -1,0 +1,3 @@
+- **ФИО студента** — Пейсахов Эйтан Иридович
+- **Название датасета** — The Complete Journey
+- **Ссылка на датасет** — [dunnhumby Source Files](https://www.dunnhumby.com/source-files/)
