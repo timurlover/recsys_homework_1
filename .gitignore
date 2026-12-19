@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+venv/
+.env
+data/
+__pycache__/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+*.zip
+*.xlsx
